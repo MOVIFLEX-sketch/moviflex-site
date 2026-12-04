@@ -28,3 +28,4 @@ assert.doesNotMatch(lancement, /<CODE>|<LIEN_AVIS>|301/);
 assert.ok(lancement.indexOf('src=:src') < lancement.indexOf('code=FICTIF%201            '), 'règle la plus spécifique en premier');
 assert.throws(() => generer({ SIEGE_LANCEMENT: 'true' }, modele), /SIEGE_CODE/);
 console.log('Site : tous les contrôles réussis.');
+assert.ok(fs.existsSync(path.join(site, 'images', 'siege-ballon.jpg')), 'photo');

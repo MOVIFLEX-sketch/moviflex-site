@@ -1,6 +1,7 @@
 module.exports = function (eleventyConfig) {
   // Copie telle quelle des fichiers statiques (CSS, JS, robots, sitemap)
   eleventyConfig.addPassthroughCopy("src/style.css");
+  eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/common.js");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy("src/sitemap.xml");
