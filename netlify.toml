@@ -8,34 +8,19 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-# --- QR codes MOVIFLEX : siege ballon (se) ---
-# Destinations provisoires : a modifier ici uniquement, jamais dans les QR codes.
-[[redirects]]
-from = "/installation-se"
-to = "/produits/"
-status = 302
-force = true
+# Les redirections QR du siège ballon (…-se) sont dans le fichier _redirects,
+# généré au build par scripts/redirections.js.
 
-[[redirects]]
-from = "/exercices-se"
-to = "/app/?produit=siege-ballon&src=:src"
-status = 302
-force = true
-[redirects.query]
-src = ":src"
+# Pages du siège ballon non lancées : jamais indexées (à retirer au lancement).
+[[headers]]
+  for = "/siege-ballon/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
 
-[[redirects]]
-from = "/exercices-se"
-to = "/app/?produit=siege-ballon"
-status = 302
-force = true
-
-[[redirects]]
-from = "/avis-se"
-to = "/produits/"
-status = 302
-force = true
-
+[[headers]]
+  for = "/produits/siege-ballon/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
 
 [[redirects]]
   from = "/app/*"

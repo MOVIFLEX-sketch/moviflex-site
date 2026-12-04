@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Site vitrine MOVIFLEX — généré avec Eleventy",
   "scripts": {
-    "build": "eleventy",
+    "build": "eleventy && node scripts/redirections.js",
     "serve": "eleventy --serve"
   },
   "devDependencies": {

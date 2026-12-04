@@ -1,0 +1,7 @@
+# Version de LANCEMENT (modèle, non publié tel quel).
+# <CODE> et <LIEN_AVIS> sont remplacés au build à partir des variables Netlify
+# SIEGE_CODE et SIEGE_AVIS_URL. Ne jamais écrire le code dans ce fichier.
+/installation-se   /siege-ballon/guide-installation/   302!
+/exercices-se   src=:src   /app/?produit=siege-ballon&code=<CODE>&src=:src   302!
+/exercices-se              /app/?produit=siege-ballon&code=<CODE>            302!
+/avis-se   <LIEN_AVIS>   302!

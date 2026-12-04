@@ -1,0 +1,41 @@
+---
+layout: base.njk
+title: "Siège ballon ergonomique – Guide d'installation | MOVIFLEX"
+description: "Installer votre siège ballon MOVIFLEX : vidéo, gonflage, choix de la taille et entretien de la housse."
+ogImage: "https://moviflex-sketch.github.io/moviflex-assets/images/logo-blanc.png"
+permalink: /siege-ballon/guide-installation/
+robots: "noindex, nofollow"
+eleventyExcludeFromCollections: true
+# À renseigner : identifiant de la vidéo YouTube (non répertoriée).
+videoYoutubeId: ""
+---
+<section style="padding-top:140px;" aria-labelledby="guide-h1">
+  <div class="container" style="max-width:760px;">
+    <p class="section-label">Siège ballon ergonomique</p>
+    <h1 id="guide-h1" class="display-title" style="font-size:clamp(30px,4vw,46px);margin-bottom:16px;">Guide d'installation</h1>
+    <div class="divider" style="margin-bottom:32px;"></div>
+
+    {% if videoYoutubeId %}
+    <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000;margin-bottom:32px;">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ videoYoutubeId }}" title="Vidéo d'installation du siège ballon" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+    </div>
+    {% else %}
+    <div style="padding:64px 20px;text-align:center;border-radius:16px;background:#EEF2EE;margin-bottom:32px;">
+      <p class="body-text">Vidéo d'installation : bientôt disponible.</p>
+    </div>
+    {% endif %}
+
+    <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">1. Choisir la taille</h2>
+    <p class="body-text" style="margin-bottom:24px;"><strong>55 cm</strong> : de 1,50 m à 1,65 m<br><strong>65 cm</strong> : de 1,65 m à 1,85 m</p>
+
+    <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">2. Gonfler avec la pompe</h2>
+    <p class="body-text" style="margin-bottom:24px;">Suivez la démonstration de la vidéo d'installation.</p>
+
+    <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">3. Entretenir la housse</h2>
+    <p class="body-text" style="margin-bottom:32px;">Consignes à compléter.</p>
+
+    <a href="/exercices-se?src=guide" class="btn btn-accent" rel="nofollow">Accéder à mes exercices</a>
+
+    <p class="body-text" style="margin-top:40px;">Une question ? Écrivez-nous à <a href="mailto:contact@moviflex13.com">contact@moviflex13.com</a> ou sur <a href="https://wa.me/33637184262" target="_blank" rel="noopener">WhatsApp</a>.</p>
+  </div>
+</section>
