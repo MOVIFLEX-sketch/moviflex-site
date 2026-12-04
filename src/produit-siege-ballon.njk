@@ -7,9 +7,6 @@ ogType: "product"
 permalink: /produits/siege-ballon/
 robots: "noindex, nofollow"
 eleventyExcludeFromCollections: true
-# À renseigner : lien Amazon de la fiche et adresse d'une photo du produit.
-amazonUrl: ""
-imageProduit: "/images/siege-ballon.jpg"
 ---
 <section aria-label="Siège ballon ergonomique MOVIFLEX">
   <div class="hero-banner">
@@ -20,7 +17,6 @@ imageProduit: "/images/siege-ballon.jpg"
       <p class="hero-subtitle">Un ballon d'assise pour le bureau et le salon, accompagné de vidéos conçues par un kinésithérapeute.</p>
       <div class="hero-ctas" style="margin-top:48px;">
         <a href="#produit" class="btn btn-white" style="background:#fff;color:var(--c-dark);font-weight:500;">Découvrir le siège ballon</a>
-        {% if amazonUrl %}<a href="{{ amazonUrl }}" target="_blank" rel="noopener sponsored" class="btn btn-amazon">Acheter sur Amazon</a>{% endif %}
       </div>
     </div>
   </div>
@@ -30,8 +26,9 @@ imageProduit: "/images/siege-ballon.jpg"
   <div class="container">
     <div class="split-layout">
       <div class="product-visual reveal">
-        {% if imageProduit %}<img src="{{ imageProduit }}" alt="Siège ballon ergonomique MOVIFLEX" style="width:100%;height:100%;object-fit:contain;border-radius:16px;position:relative;z-index:1;" loading="lazy" />
-        {% else %}<p class="body-text" style="text-align:center;padding:80px 20px;">Photo à venir</p>{% endif %}
+        {% set c = siege.couleurs[0] %}
+        <img id="siege-photo" src="{{ c.image }}" alt="Siège ballon ergonomique MOVIFLEX, {{ c.nom }}" style="width:100%;height:100%;object-fit:contain;border-radius:16px;position:relative;z-index:1;" />
+        <p id="siege-sans-photo" class="body-text" style="text-align:center;padding:80px 20px;" hidden>Photo à venir</p>
       </div>
       <div class="product-content reveal reveal-delay-2">
         <p class="section-label">Le produit</p>
@@ -39,14 +36,41 @@ imageProduit: "/images/siege-ballon.jpg"
         <div class="divider"></div>
         <div class="product-features">
           <div class="product-feat"><div class="feat-num">1</div><div class="feat-text"><h4>Deux tailles</h4><p>55 cm pour 1,50 à 1,65 m, 65 cm pour 1,65 à 1,85 m.</p></div></div>
-          <div class="product-feat"><div class="feat-num">2</div><div class="feat-text"><h4>Housse, base lestée et pompe</h4><p>Housse textile grise texturée et ceinture MOVIFLEX. Le gonflage est expliqué pas à pas dans le guide d'installation.</p></div></div>
-          <div class="product-feat"><div class="feat-num">3</div><div class="feat-text"><h4>Vidéos incluses</h4><p>Mobilité assise au bureau, gym et renforcement au salon, dans l'application MOVIFLEX.</p></div></div>
+          <div class="product-feat"><div class="feat-num">2</div><div class="feat-text"><h4>Housse, base lestée et pompe</h4><p>Housse en gris bouclé ou en velours côtelé taupe. Base lestée pour un meilleur maintien du ballon. Le gonflage est expliqué pas à pas dans le guide d'installation.</p></div></div>
+          <div class="product-feat"><div class="feat-num">3</div><div class="feat-text"><h4>Vidéos incluses</h4><p>Exercices en position assise et exercices d'assouplissement pour travailler votre posture, dans l'application MOVIFLEX.</p></div></div>
         </div>
-        {% if amazonUrl %}<a href="{{ amazonUrl }}" target="_blank" rel="noopener sponsored" class="btn btn-accent">Acheter sur Amazon</a>
-        {% else %}<p class="body-text">Bientôt disponible sur Amazon.</p>{% endif %}
+        <p class="body-text">Couleur : <strong id="siege-couleur">{{ siege.couleurs[0].nom }}</strong></p>
+        <div role="group" aria-label="Choisir la couleur" style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px;">
+          {% for c in siege.couleurs %}<button type="button" class="siege-teinte" aria-pressed="{{ 'true' if loop.first else 'false' }}" data-nom="{{ c.nom }}" data-image="{{ c.image }}" data-amazon="{{ c.amazonUrl }}" style="display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;cursor:pointer;font:inherit;font-size:14px;border:2px solid {{ 'var(--c-dark)' if loop.first else 'transparent' }};"><span aria-hidden="true" style="width:18px;height:18px;border-radius:50%;background:{{ c.pastille }};"></span>{{ c.nom }}</button>
+          {% endfor %}
+        </div>
+        <a id="siege-amazon" href="{{ siege.couleurs[0].amazonUrl }}" target="_blank" rel="noopener sponsored" class="btn btn-accent"{% if not siege.couleurs[0].amazonUrl %} hidden{% endif %}>Acheter sur Amazon</a>
+        <p id="siege-bientot" class="body-text"{% if siege.couleurs[0].amazonUrl %} hidden{% endif %}>Bientôt disponible sur Amazon.</p>
         <p class="body-text" style="margin-top:20px;">À découvrir aussi : <a href="/kit-elastiques/">le Kit Élastiques MOVIFLEX</a>.</p>
         <p class="body-text">Une question ? <a href="mailto:contact@moviflex13.com">contact@moviflex13.com</a></p>
       </div>
     </div>
   </div>
 </section>
+
+<style>#siege-photo[hidden], #siege-amazon[hidden] { display: none !important; }</style>
+<script>
+document.querySelectorAll('.siege-teinte').forEach(function (bouton) {
+  bouton.addEventListener('click', function () {
+    var d = bouton.dataset;
+    document.querySelectorAll('.siege-teinte').forEach(function (b) {
+      b.setAttribute('aria-pressed', b === bouton);
+      b.style.borderColor = b === bouton ? 'var(--c-dark)' : 'transparent';
+    });
+    var photo = document.getElementById('siege-photo');
+    photo.hidden = !d.image;
+    if (d.image) { photo.src = d.image; photo.alt = 'Siège ballon ergonomique MOVIFLEX, ' + d.nom; }
+    document.getElementById('siege-sans-photo').hidden = !!d.image;
+    document.getElementById('siege-couleur').textContent = d.nom;
+    var lien = document.getElementById('siege-amazon');
+    if (d.amazon) lien.href = d.amazon; else lien.removeAttribute('href');
+    lien.hidden = !d.amazon;
+    document.getElementById('siege-bientot').hidden = !!d.amazon;
+  });
+});
+</script>
