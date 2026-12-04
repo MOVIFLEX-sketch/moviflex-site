@@ -1,0 +1,78 @@
+{
+  "miseEnService": {
+    "duree": "7 à 10 minutes à la pompe manuelle pour gonfler votre siège",
+    "etapes": [
+      "Ouvrez la fermeture éclair de la housse (sous la ceinture). La base lestée est déjà en place : glissez-y simplement le ballon dégonflé.",
+      "Placez la valve du ballon au niveau de l'ouverture de la fermeture.",
+      "Retirez le bouchon avec le retire-bouchon, insérez la pompe et gonflez jusqu'à environ 80 %.",
+      "Ajustez la housse autour du ballon, valve à l'ouverture, puis fermez la fermeture éclair en grande partie : à 100 %, elle ne se fermerait plus.",
+      "Terminez le gonflage jusqu'à obtenir un ballon bien rond, sans pli.",
+      "Retirez la pompe et bouchez aussitôt le trou avec votre doigt, puis remettez le bouchon bien enfoncé. Refermez complètement la fermeture éclair.",
+      "C'est prêt ! La ceinture, déjà en place, recouvre la fermeture."
+    ],
+    "photos": [
+      [
+        "etape-1-2",
+        "Étapes 1 et 2"
+      ],
+      [
+        "etape-3-5",
+        "Étapes 3 à 5"
+      ],
+      [
+        "etape-6",
+        "Étape 6"
+      ],
+      [
+        "etape-7",
+        "Étape 7"
+      ],
+      [
+        "etape-fin",
+        "Siège prêt"
+      ]
+    ]
+  },
+  "gonflage": {
+    "cas": [
+      [
+        "sous-gonfle",
+        "Sous-gonflé",
+        "La housse fait des plis et le ballon paraît trop petit pour elle. L'assise est basse et instable."
+      ],
+      [
+        "bien-gonfle",
+        "Bien gonflé",
+        "La housse est tendue, sans aucun pli sur toute la surface. Le siège est prêt à l'emploi."
+      ]
+    ],
+    "notes": [
+      "Le ballon vous semble trop petit pour la housse ? Il manque presque toujours de l'air. Continuez à gonfler, par petites touches, jusqu'à ce que la housse soit bien tendue.",
+      "Trouvez votre confort : certains préfèrent une assise plus ferme, d'autres plus souple. Ajustez par petites touches jusqu'à une position stable et confortable.",
+      "Les premiers jours : le ballon peut perdre un peu de pression au début. Vérifiez-le après 2 semaines, puis régulièrement."
+    ]
+  },
+  "installation": {
+    "intro": "Assis sur un ballon, le corps reste en mouvement : l'assise instable sollicite en douceur les muscles du tronc, favorise une posture plus droite et aide à limiter la sédentarité de la journée de travail.",
+    "alt": "Position conseillée au bureau : tête droite, épaules relâchées, dos long, bras à 90°, écran à 50-70 cm avec le haut à hauteur des yeux, jambes à 90-110°, pieds à plat",
+    "conseil": "Bougez votre bassin librement : c'est le principe de l'assise active. Une hauteur de bureau entre 70 et 80 cm est recommandée pour une utilisation optimale du ballon. Pour trouver votre position idéale, vous pouvez ajuster le gonflage. Si vous êtes trop haut par rapport au bureau (coudes au-dessus du plan de travail), avancez-vous légèrement vers l'avant du ballon, en gardant une bonne stabilité et les pieds à plat : votre assise s'abaisse et la hauteur devient adaptée."
+  },
+  "entretien": {
+    "intro": "Lavage en machine à 30 °C ou à la main.",
+    "etapes": [
+      "Dégonflez complètement le ballon.",
+      "Ouvrez la fermeture éclair de la housse (sous la ceinture).",
+      "Retirez le ballon intérieur et la base lestée.",
+      "Lavez la housse en machine : dans un grand sac de lavage (filet), 30 °C, fermeture éclair fermée de préférence. Le lavage à la main reste possible.",
+      "Pas d'essorage, de sèche-linge ni de repassage : laissez sécher à l'air.",
+      "Remettez la base et le ballon dans la housse, puis regonflez (voir Mise en service)."
+    ],
+    "important": "Ne lavez ni la base lestée (PVC) ni le ballon intérieur : essuyez-les simplement avec un chiffon humide.",
+    "ballon": [
+      "Essuyez avec un chiffon humide.",
+      "Évitez solvants et produits abrasifs.",
+      "Rangez le siège à l'abri du soleil direct."
+    ],
+    "remarque": "Un usage intensif peut faire légèrement boulocher le tissu et demander un regonflage régulier."
+  }
+}

@@ -28,11 +28,29 @@ videoYoutubeId: ""
     <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">1. Choisir la taille</h2>
     <p class="body-text" style="margin-bottom:24px;"><strong>55 cm</strong> : de 1,50 m à 1,65 m<br><strong>65 cm</strong> : de 1,65 m à 1,85 m</p>
 
-    <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">2. Gonfler avec la pompe</h2>
-    <p class="body-text" style="margin-bottom:24px;">Suivez la démonstration de la vidéo d'installation.</p>
+    {% set h2 = "font-family:var(--font-display);font-size:23px;margin:36px 0 10px;" %}
+    {% set img = "width:100%;border-radius:12px;display:block;" %}
+    {% set g = guideSiege %}
+    <h2 style="{{ h2 }}">2. Mise en service</h2>
+    <p class="body-text"><strong>{{ g.miseEnService.duree }}</strong></p>
+    <ol class="body-text" style="padding-left:22px;">{% for t in g.miseEnService.etapes %}<li style="margin-bottom:6px;">{{ t }}</li>{% endfor %}</ol>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:16px;">{% for p in g.miseEnService.photos %}<img src="/images/siege-guide/{{ p[0] }}.jpg" alt="{{ p[1] }}" loading="lazy" style="{{ img }}" />{% endfor %}</div>
 
-    <h2 style="font-family:var(--font-display);font-size:23px;margin-bottom:8px;">3. Entretenir la housse</h2>
-    <p class="body-text" style="margin-bottom:32px;">Consignes à compléter.</p>
+    <h2 style="{{ h2 }}">3. Sous-gonflé ou bien gonflé ?</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:16px;">{% for c in g.gonflage.cas %}<figure style="margin:0;"><img src="/images/siege-guide/{{ c[0] }}.jpg" alt="{{ c[1] }}" loading="lazy" style="{{ img }}" /><figcaption class="body-text"><strong>{{ c[1] }}.</strong> {{ c[2] }}</figcaption></figure>{% endfor %}</div>
+    {% for t in g.gonflage.notes %}<p class="body-text" style="margin-bottom:10px;">{{ t }}</p>{% endfor %}
+
+    <h2 style="{{ h2 }}">4. Bien s'installer</h2>
+    <p class="body-text">{{ g.installation.intro }}</p>
+    <img src="/images/siege-guide/bien-s-installer.jpg" alt="{{ g.installation.alt }}" loading="lazy" style="{{ img }}margin:16px 0;" />
+    <p class="body-text"><strong>Le conseil du kiné.</strong> {{ g.installation.conseil }}</p>
+
+    <h2 style="{{ h2 }}">5. Entretien</h2>
+    <p class="body-text">{{ g.entretien.intro }}</p>
+    <ol class="body-text" style="padding-left:22px;">{% for t in g.entretien.etapes %}<li style="margin-bottom:6px;">{{ t }}</li>{% endfor %}</ol>
+    <p class="body-text"><strong>Important :</strong> {{ g.entretien.important }}</p>
+    <ul class="body-text" style="padding-left:22px;margin:12px 0;">{% for t in g.entretien.ballon %}<li>{{ t }}</li>{% endfor %}</ul>
+    <p class="body-text" style="margin-bottom:32px;">{{ g.entretien.remarque }}</p>
 
     <a href="/exercices-se?src=guide" class="btn btn-accent" rel="nofollow">Accéder à mes exercices</a>
 
