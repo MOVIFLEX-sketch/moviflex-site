@@ -119,7 +119,7 @@ schema2: |
       </div>
       <div class="product-content reveal reveal-delay-2">
         <p class="section-label">Le produit</p>
-        <h2 id="siege-h2" class="display-title" style="font-size:clamp(32px,4vw,48px);margin-bottom:16px;">Un ballon d'assise, une base lestée, des vidéos</h2>
+        <h2 id="siege-h2" class="display-title" style="font-size:clamp(32px,4vw,48px);margin-bottom:16px;">Tout ce qui est inclus avec votre siège</h2>
         <div class="divider"></div>
         <p class="body-text" style="margin-bottom:8px;">Le siège ballon ergonomique MOVIFLEX associe une assise active et des exercices guidés, réalisés et expliqués par Sofiane, kinésithérapeute.</p>
         <p class="body-text" style="margin:16px 0 8px;">Couleur : <strong id="siege-couleur">{{ siege.couleurs[0].nom }}</strong></p>
@@ -128,10 +128,10 @@ schema2: |
           {% endfor %}
         </div>
         <div class="product-features">
-          <div class="product-feat"><div class="feat-num">1</div><div class="feat-text"><h4>Tailles disponibles</h4><p>55 cm pour 1,50 à 1,65 m, 65 cm pour 1,65 à 1,85 m.</p></div></div>
-          <div class="product-feat"><div class="feat-num">2</div><div class="feat-text"><h4>Housse, base lestée et pompe</h4><p>Housse disponible en gris bouclé ou en velours côtelé taupe. Base lestée pour un meilleur maintien du ballon. Pompe incluse, avec 3 bouchons et 2 retire-bouchons.</p></div></div>
-          <div class="product-feat"><div class="feat-num">3</div><div class="feat-text"><h4>Vidéos gratuites incluses</h4><p>Exercices en position assise et exercices d'assouplissement pour travailler votre posture, avec un accès gratuit grâce à votre code sur l'application MOVIFLEX.</p></div></div>
-          <div class="product-feat"><div class="feat-num">4</div><div class="feat-text"><h4>Guide d'installation pas à pas</h4><p>Gonflage, réglage de la hauteur et entretien de la housse, expliqués en photos.</p></div></div>
+          <div class="product-feat"><div class="feat-num">1</div><div class="feat-text"><h4>Deux tailles</h4><p>55 cm pour 1,50 à 1,65 m, 65 cm pour 1,65 à 1,85 m.</p></div></div>
+          <div class="product-feat"><div class="feat-num">2</div><div class="feat-text"><h4>Deux coloris</h4><p>Une housse en gris bouclé ou en velours côtelé taupe.</p></div></div>
+          <div class="product-feat"><div class="feat-num">3</div><div class="feat-text"><h4>Base lestée et pompe</h4><p>La base lestée assure un meilleur maintien du ballon. La pompe est livrée avec 3 bouchons et 2 retire-bouchons.</p></div></div>
+          <div class="product-feat"><div class="feat-num">4</div><div class="feat-text"><h4>Vidéos gratuites</h4><p>Accès avec votre code dans l'application MOVIFLEX, sans abonnement.</p></div></div>
         </div>
         <a href="{{ siege.couleurs[0].amazonUrl or '#produit' }}" data-siege-amazon target="_blank" rel="noopener sponsored" class="btn btn-accent">Voir le ballon sur Amazon</a>
         <p id="siege-bientot" class="body-text" style="margin-top:12px;" hidden>Bientôt disponible sur Amazon.</p>
@@ -150,11 +150,11 @@ schema2: |
     </div>
     <div class="benefits-grid">
       <div class="benefit-item reveal reveal-delay-1" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">01</div><h3 style="color:var(--c-dark);">Une assise qui bouge</h3><p style="color:var(--c-mid);">Bougez votre bassin librement : c'est le principe de l'assise active.</p></div>
-      <div class="benefit-item reveal reveal-delay-2" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">02</div><h3 style="color:var(--c-dark);">Des exercices au bureau</h3><p style="color:var(--c-mid);">Des vidéos d'exercices en position assise, à pratiquer sans quitter votre poste.</p></div>
-      <div class="benefit-item reveal reveal-delay-3" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">03</div><h3 style="color:var(--c-dark);">De l'assouplissement au salon</h3><p style="color:var(--c-mid);">Des exercices d'assouplissement pour travailler votre posture, à votre rythme.</p></div>
-      <div class="benefit-item reveal reveal-delay-1" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">04</div><h3 style="color:var(--c-dark);">Un ballon bien maintenu</h3><p style="color:var(--c-mid);">La base lestée assure un meilleur maintien du ballon.</p></div>
-      <div class="benefit-item reveal reveal-delay-2" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">05</div><h3 style="color:var(--c-dark);">Deux tailles, deux coloris</h3><p style="color:var(--c-mid);">55 ou 65 cm selon votre taille, en gris bouclé ou en velours côtelé taupe.</p></div>
-      <div class="benefit-item reveal reveal-delay-3" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">06</div><h3 style="color:var(--c-dark);">Une housse lavable</h3><p style="color:var(--c-mid);">Lavage en machine à 30 °C, pour garder votre siège propre longtemps.</p></div>
+      <div class="benefit-item reveal reveal-delay-2" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">02</div><h3 style="color:var(--c-dark);">Le tronc sollicité en douceur</h3><p style="color:var(--c-mid);">L'assise instable fait travailler en douceur les muscles du tronc.</p></div>
+      <div class="benefit-item reveal reveal-delay-3" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">03</div><h3 style="color:var(--c-dark);">Une posture plus droite</h3><p style="color:var(--c-mid);">L'assise active favorise une posture plus droite, séance après séance.</p></div>
+      <div class="benefit-item reveal reveal-delay-1" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">04</div><h3 style="color:var(--c-dark);">Moins de sédentarité</h3><p style="color:var(--c-mid);">Elle aide à limiter la sédentarité de la journée de travail.</p></div>
+      <div class="benefit-item reveal reveal-delay-2" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">05</div><h3 style="color:var(--c-dark);">Des pauses actives au bureau</h3><p style="color:var(--c-mid);">Des exercices de mobilité en position assise, sans quitter votre poste.</p></div>
+      <div class="benefit-item reveal reveal-delay-3" style="border-top:1px solid rgba(59,107,74,0.15);"><div class="benefit-num" style="color:rgba(59,107,74,0.12);">06</div><h3 style="color:var(--c-dark);">De l'assouplissement au salon</h3><p style="color:var(--c-mid);">Des exercices d'assouplissement au sol ou à genoux, à votre rythme.</p></div>
     </div>
   </div>
 </section>
@@ -167,12 +167,12 @@ schema2: |
         <p class="section-label">Guide d'installation vidéo</p>
         <h2 id="guide-h2" class="display-title" style="font-size:clamp(32px,4vw,48px);margin-bottom:16px;">Installé en <em style="font-style:italic;color:var(--c-accent);">7 à 10 minutes</em></h2>
         <div class="divider"></div>
-        <p class="body-text" style="margin-bottom:32px;">La vidéo d'installation est en accès libre, sans compte ni code. Chaque siège ballon MOVIFLEX est accompagné d'un guide d'installation illustré et de vidéos d'exercices conçues par Sofiane, notre fondateur.</p>
+        <p class="body-text" style="margin-bottom:32px;">Gonflage, hauteur du bureau, entretien de la housse : tout ce qu'il faut pour bien démarrer, en photos et en vidéo.</p>
         <div class="guide-features">
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><path d="M6 10l3 3 5-5"/></svg></div><div><h4>Mise en service pas à pas</h4><p>Ouverture de la housse, gonflage avec la pompe, fermeture : chaque étape est illustrée.</p></div></div>
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2a8 8 0 1 0 0 16A8 8 0 0 0 10 2z"/><path d="M10 6v4l3 3"/></svg></div><div><h4>Bien s'installer au bureau</h4><p>Hauteur de bureau, position des pieds, de l'écran et des bras : les repères pour vous installer confortablement.</p></div></div>
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M2 8h16"/></svg></div><div><h4>Entretien de la housse</h4><p>Lavage, séchage et conseils pour garder votre siège en bon état.</p></div></div>
-          <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><polygon points="8,7 14,10 8,13" fill="var(--c-accent)" stroke="none"/></svg></div><div><h4>Vidéos offertes avec l'application MOVIFLEX</h4><p>Accès gratuit avec votre code, sans abonnement.</p></div></div>
+          <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><polygon points="8,7 14,10 8,13" fill="var(--c-accent)" stroke="none"/></svg></div><div><h4>Une vidéo en accès libre</h4><p>Elle montre l'installation de A à Z, sans compte ni code.</p></div></div>
         </div>
         <a href="/siege-ballon/guide-installation/" class="btn btn-accent" style="margin-top:28px;">Lire le guide d'installation complet</a>
       </div>
@@ -202,10 +202,8 @@ schema2: |
       <div class="divider"></div>
     </div>
     <div class="trust-grid">
-      <div class="trust-item reveal reveal-delay-1"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2a8 8 0 1 0 0 16A8 8 0 0 0 10 2z"/><path d="M7 9l2 2 4-4"/></svg></div><div class="trust-text"><h4>Conçu par un kinésithérapeute</h4><p>Les exercices sont pensés, réalisés et expliqués par Sofiane Mokhtari, notre fondateur.</p></div></div>
-      <div class="trust-item reveal reveal-delay-2"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2L2 6v6c0 4 8 6 8 6s8-2 8-6V6L10 2z"/></svg></div><div class="trust-text"><h4>Une base lestée pour plus de maintien</h4><p>Votre ballon reste bien en place, au bureau comme à la maison.</p></div></div>
-      <div class="trust-item reveal reveal-delay-3"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M2 8h16"/></svg></div><div class="trust-text"><h4>Tout le nécessaire est fourni</h4><p>Pompe, 3 bouchons et 2 retire-bouchons sont inclus avec votre siège.</p></div></div>
-      <div class="trust-item reveal reveal-delay-1"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><polygon points="8,7 14,10 8,13" fill="var(--c-accent)" stroke="none"/></svg></div><div class="trust-text"><h4>Vidéos gratuites, sans abonnement</h4><p>Accès avec votre code dans l'application MOVIFLEX.</p></div></div>
+      <div class="trust-item reveal reveal-delay-1"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2a8 8 0 1 0 0 16A8 8 0 0 0 10 2z"/><path d="M7 9l2 2 4-4"/></svg></div><div class="trust-text"><h4>Conçu par un kinésithérapeute</h4><p>Sofiane Mokhtari, notre fondateur, a pensé, réalisé et expliqué lui-même les exercices.</p></div></div>
+      <div class="trust-item reveal reveal-delay-2"><div class="trust-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2L2 6v6c0 4 8 6 8 6s8-2 8-6V6L10 2z"/></svg></div><div class="trust-text"><h4>Une marque française</h4><p>MOVIFLEX conçoit ses produits et ses contenus en France.</p></div></div>
     </div>
   </div>
 </section>
@@ -250,7 +248,7 @@ schema2: |
   <div class="container cta-inner">
     <p class="section-label" style="color:rgba(255,255,255,0.4);text-align:center;">Passez à l'action</p>
     <h2 id="cta-h2" class="cta-title reveal">Faites de votre assise un moment de <em>mouvement</em>.</h2>
-    <p class="cta-subtitle reveal reveal-delay-1">Un ballon d'assise, une base lestée, des vidéos conçues par un kinésithérapeute.</p>
+    <p class="cta-subtitle reveal reveal-delay-1">Choisissez votre taille, votre coloris, et commencez à bouger.</p>
     <div class="cta-btns reveal reveal-delay-2">
       <a href="{{ siege.couleurs[0].amazonUrl or '#produit' }}" data-siege-amazon target="_blank" rel="noopener sponsored" class="btn btn-amazon" style="font-size:15px;padding:16px 32px;">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
