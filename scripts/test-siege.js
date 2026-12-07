@@ -19,7 +19,7 @@ for (const p of pages(site)) {
   assert.doesNotMatch(fs.readFileSync(p, 'utf8'), /href="#" onclick="[^"]*modal-contact/, `${rel} : lien Contact vers #`);
 }
 const regles = lire('_redirects').split('\n').filter((l) => l.startsWith('/'));
-assert.deepStrictEqual(regles.map((l) => l.split(/\s+/)), ['/installation-se', '/exercices-se', '/avis-se'].map((s) => [s, '/produits/', '302!']));
+assert.deepStrictEqual(regles.map((l) => l.split(/\s+/)), [['/installation-se', '/siege-ballon/guide-installation/', '302!'], ['/exercices-se', '/produits/', '302!'], ['/avis-se', '/produits/', '302!']]);
 
 const modele = (f) => fs.readFileSync(path.join(__dirname, '..', 'redirections', f), 'utf8').replace(/\r\n/g, '\n');
 const lancement = generer({ SIEGE_LANCEMENT: 'true', SIEGE_CODE: 'FICTIF 1' }, modele);
