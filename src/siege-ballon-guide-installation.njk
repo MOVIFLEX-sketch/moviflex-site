@@ -9,6 +9,7 @@ eleventyExcludeFromCollections: true
 ---
 <section style="padding-top:140px;" aria-labelledby="guide-h1">
   <div class="container" style="max-width:760px;">
+    <a href="/produits/siege-ballon/" id="retour" style="display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;font-size:15px;font-weight:600;color:var(--c-accent);text-decoration:none;">← Retour</a>
     <p class="section-label">Siège ballon ergonomique</p>
     <h1 id="guide-h1" class="display-title" style="font-size:clamp(30px,4vw,46px);margin-bottom:16px;">Guide d'installation</h1>
     <div class="divider" style="margin-bottom:32px;"></div>
@@ -55,3 +56,8 @@ eleventyExcludeFromCollections: true
     <p class="body-text" style="margin-top:40px;">Une question ? Écrivez-nous à <a href="mailto:contact@moviflex13.com">contact@moviflex13.com</a> ou sur <a href="https://wa.me/33637184262" target="_blank" rel="noopener">WhatsApp</a>.</p>
   </div>
 </section>
+<script>
+document.getElementById('retour').addEventListener('click', function (e) {
+  if (history.length > 1 && document.referrer.indexOf(location.origin) === 0) { e.preventDefault(); history.back(); }
+});
+</script>
