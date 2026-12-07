@@ -160,29 +160,34 @@ schema2: |
 </section>
 
 <!-- ─── GUIDE ─── -->
-<section id="guide" aria-labelledby="guide-h2" style="background:var(--c-bg);padding:100px 0;">
+<section id="installation" aria-labelledby="guide-h2" style="background:var(--c-bg);padding:100px 0;">
   <div class="container">
     <div class="guide-layout">
       <div class="guide-content reveal">
-        <p class="section-label">Guide d'utilisation</p>
+        <p class="section-label">Guide d'installation vidéo</p>
         <h2 id="guide-h2" class="display-title" style="font-size:clamp(32px,4vw,48px);margin-bottom:16px;">Installé en <em style="font-style:italic;color:var(--c-accent);">7 à 10 minutes</em></h2>
         <div class="divider"></div>
-        <p class="body-text" style="margin-bottom:32px;">Chaque siège ballon MOVIFLEX est accompagné d'un guide d'installation illustré et de vidéos d'exercices conçues par Sofiane, notre fondateur.</p>
+        <p class="body-text" style="margin-bottom:32px;">La vidéo d'installation est en accès libre, sans compte ni code. Chaque siège ballon MOVIFLEX est accompagné d'un guide d'installation illustré et de vidéos d'exercices conçues par Sofiane, notre fondateur.</p>
         <div class="guide-features">
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><path d="M6 10l3 3 5-5"/></svg></div><div><h4>Mise en service pas à pas</h4><p>Ouverture de la housse, gonflage avec la pompe, fermeture : chaque étape est illustrée.</p></div></div>
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><path d="M10 2a8 8 0 1 0 0 16A8 8 0 0 0 10 2z"/><path d="M10 6v4l3 3"/></svg></div><div><h4>Bien s'installer au bureau</h4><p>Hauteur de bureau, position des pieds, de l'écran et des bras : les repères pour vous installer confortablement.</p></div></div>
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M2 8h16"/></svg></div><div><h4>Entretien de la housse</h4><p>Lavage, séchage et conseils pour garder votre siège en bon état.</p></div></div>
           <div class="guide-feat"><div class="guide-feat-icon"><svg viewBox="0 0 20 20" fill="none" stroke="var(--c-accent)" stroke-width="1.8"><circle cx="10" cy="10" r="8"/><polygon points="8,7 14,10 8,13" fill="var(--c-accent)" stroke="none"/></svg></div><div><h4>Vidéos offertes avec l'application MOVIFLEX</h4><p>Accès gratuit avec votre code, sans abonnement.</p></div></div>
         </div>
-        <a href="/siege-ballon/guide-installation/" class="btn btn-accent" style="margin-top:28px;">Lire le guide d'installation</a>
+        <a href="/siege-ballon/guide-installation/" class="btn btn-accent" style="margin-top:28px;">Lire le guide d'installation complet</a>
       </div>
       <div class="guide-visual reveal reveal-delay-2">
+        {% if siege.videoInstallation %}
+        <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000;">
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ siege.videoInstallation }}" title="Vidéo d'installation du siège ballon" allowfullscreen loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+        </div>
+        <p class="body-text" style="margin-top:12px;font-size:14px;">Vidéo en accès libre : aucun compte ni code nécessaire.</p>
+        {% else %}
         <div class="guide-video-card">
           <img src="/images/siege-guide/etape-fin.jpg" alt="Siège ballon MOVIFLEX gonflé, prêt à l'emploi" class="guide-video-img" loading="lazy" />
-          <a href="https://moviflex13.com/app" class="guide-video-overlay" aria-label="Accéder au guide vidéo">
-            <div class="guide-play-btn"><svg viewBox="0 0 24 24" fill="white" width="28" height="28"><polygon points="5,3 19,12 5,21"/></svg></div>
-          </a>
         </div>
+        <p class="body-text" style="margin-top:12px;font-size:14px;">Vidéo d'installation : bientôt disponible, en accès libre.</p>
+        {% endif %}
       </div>
     </div>
   </div>

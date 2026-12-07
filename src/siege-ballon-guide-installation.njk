@@ -6,8 +6,6 @@ ogImage: "https://moviflex-sketch.github.io/moviflex-assets/images/logo-blanc.pn
 permalink: /siege-ballon/guide-installation/
 robots: "noindex, nofollow"
 eleventyExcludeFromCollections: true
-# À renseigner : identifiant de la vidéo YouTube (non répertoriée).
-videoYoutubeId: ""
 ---
 <section style="padding-top:140px;" aria-labelledby="guide-h1">
   <div class="container" style="max-width:760px;">
@@ -15,9 +13,9 @@ videoYoutubeId: ""
     <h1 id="guide-h1" class="display-title" style="font-size:clamp(30px,4vw,46px);margin-bottom:16px;">Guide d'installation</h1>
     <div class="divider" style="margin-bottom:32px;"></div>
 
-    {% if videoYoutubeId %}
+    {% if siege.videoInstallation %}
     <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;background:#000;margin-bottom:32px;">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ videoYoutubeId }}" title="Vidéo d'installation du siège ballon" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ siege.videoInstallation }}" title="Vidéo d'installation du siège ballon" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
     </div>
     {% else %}
     <div style="padding:64px 20px;text-align:center;border-radius:16px;background:#EEF2EE;margin-bottom:32px;">
