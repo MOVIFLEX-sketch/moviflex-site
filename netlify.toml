@@ -8,6 +8,14 @@
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+# Documents PDF : accessibles par lien direct, mais non indexes par Google
+[[headers]]
+  for = "/docs/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Content-Type = "application/pdf"
+    Content-Disposition = "inline"
+
 # --- QR codes MOVIFLEX : siege ballon (se) ---
 # Destinations provisoires : a modifier ici uniquement, jamais dans les QR codes.
 [[redirects]]
