@@ -5,6 +5,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/robots.txt");
   eleventyConfig.addPassthroughCopy("src/sitemap.xml");
 
+  // Documents PDF (notice du siège ballon, etc.) publiés tels quels dans /docs/
+  eleventyConfig.addPassthroughCopy("src/docs");
+
   // Fichiers hérités à conserver strictement à l'identique, en dehors du
   // dossier src/ pour garantir qu'Eleventy ne les traite jamais comme des
   // templates (avis.html = formulaire actif lié à Brevo/Make, guide-moviflex.html
